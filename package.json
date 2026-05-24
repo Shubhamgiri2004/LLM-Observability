@@ -1,0 +1,28 @@
+{
+  "name": "llm-observability-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Production-style LLM observability and inference logging platform",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "dev": "pnpm -r --parallel run dev",
+    "dev:frontend": "pnpm --filter @llm-obs/frontend dev",
+    "dev:backend": "pnpm --filter @llm-obs/backend dev",
+    "dev:chat": "pnpm --filter @llm-obs/backend dev",
+    "dev:ingestion": "pnpm --filter @llm-obs/ingestion-service dev",
+    "lint": "pnpm -r run lint",
+    "typecheck": "pnpm -r run typecheck",
+    "db:generate": "pnpm --filter @llm-obs/database db:generate",
+    "db:migrate": "pnpm --filter @llm-obs/database db:migrate",
+    "db:push": "pnpm --filter @llm-obs/database db:push",
+    "db:studio": "pnpm --filter @llm-obs/database db:studio",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "clean": "pnpm -r exec rimraf dist node_modules/.cache"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
